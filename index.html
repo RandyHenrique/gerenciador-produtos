@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <title>Menu Inicial - Produtos</title>
+  <style>
+    body {
+      background: linear-gradient(270deg, #fbbf24, #3b82f6, #34d399);
+      background-size: 600% 600%;
+      animation: gradientBG 15s ease infinite;
+    }
+    @keyframes gradientBG {
+      0% { background-position: 0% 50%; }
+      50% { background-position: 100% 50%; }
+      100% { background-position: 0% 50%; }
+    }
+    .dynamic-shadow:hover {
+      box-shadow: 0 10px 20px rgba(0,0,0,0.25);
+      transform: translateY(-2px);
+    }
+  </style>
+</head>
+<body class="flex items-center justify-center min-h-screen p-4">
+
+  <div class="bg-white/80 backdrop-blur-md rounded-2xl shadow-2xl p-8 w-full max-w-md text-center">
+    <h1 class="text-3xl sm:text-4xl font-bold text-gray-900 mb-6">🛒 Produtos</h1>
+    <p class="text-gray-700 mb-6">Escolha uma opção:</p>
+
+    <div class="flex flex-col sm:flex-row gap-4 justify-center">
+      <a href="cadastro.html" 
+         class="dynamic-shadow w-full sm:w-auto px-6 py-3 bg-blue-600 text-white rounded-xl shadow-lg hover:bg-blue-700 transition duration-300">
+        Cadastrar Produto
+      </a>
+      <a href="lista.html" 
+         class="dynamic-shadow w-full sm:w-auto px-6 py-3 bg-green-600 text-white rounded-xl shadow-lg hover:bg-green-700 transition duration-300">
+        Listar Produtos
+      </a>
+    </div>
+  </div>
+
+</body>
+</html>
